@@ -4,4 +4,4 @@ I started on the surface, teaching React and building frontends, and kept moving
 
 > **Now:** taking a frontier LLM from the cloud to a laptop, one kernel at a time.
 
-<img src="c137.svg" alt="Usually somewhere in dimension C-137." height="16">
+<img src="c137.svg" alt="Usually somewhere in dimension C-137" height="16">
