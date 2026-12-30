@@ -3,3 +3,5 @@
 I started on the surface, teaching React and building frontends, and kept moving down: backend, data, platform, AI, and lately inference kernels on the GPU. Nature already solved most of the hard problems; I like borrowing its answers.
 
 > **Now:** taking a frontier LLM from the cloud to a laptop, one kernel at a time.
+
+<sub><i>Usually somewhere in dimension C-137.</i></sub>
