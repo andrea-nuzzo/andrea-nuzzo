@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="16" viewBox="0 0 320 16">
+  <style>
+    text { font: italic 12px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #1a7f37; }
+    @media (prefers-color-scheme: dark) { text { fill: #7ee787; } }
+  </style>
+  <text x="0" y="12">Usually somewhere in dimension C-137.</text>
+</svg>
